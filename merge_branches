@@ -1,0 +1,9 @@
+$ git checkout main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+
+$ git merge bug-fix-typo
+Updating bd4aaa6..551d76c
+Fast-forward
+ README.md | 2 +-
+1 file changed, 1 insertion(+), 1 deletion(-)
